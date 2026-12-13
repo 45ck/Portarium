@@ -178,6 +178,10 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a PR.
 - Security reports: [GitHub Security Advisories](https://github.com/45ck/Portarium/security/advisories/new)
 - Support guide: [SUPPORT.md](SUPPORT.md)
 
+## Author
+
+Built by [Calvin Kennedy](https://calvinkennedy.com/?utm_source=github&utm_medium=readme&utm_campaign=portarium), an independent software developer in Newcastle, Australia. I help people finish and ship software they've already started, including apps built with AI tools.
+
 ## License
 
 Released under the [MIT License](LICENSE).
